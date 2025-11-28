@@ -1,0 +1,30 @@
+<html>
+<head>
+  <title>Mini Portal</title>
+</head>
+<body>
+
+<h2>Course Registration</h2>
+<form>
+  Name: <input type="text"><br>
+  Student ID: <input type="text"><br>
+  Course:
+  <select>
+    <option>CS101</option>
+    <option>CS201</option>
+    <option>CS301</option>
+  </select><br>
+  <button>Register</button>
+</form>
+
+<hr>
+
+<h2>Event Calendar</h2>
+<table border="1">
+  <tr><th>Date</th><th>Event</th></tr>
+  <tr><td>05-Dec</td><td>Orientation</td></tr>
+  <tr><td>10-Dec</td><td>Git Workshop</td></tr>
+</table>
+
+</body>
+</html>
